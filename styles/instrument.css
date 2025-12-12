@@ -1,0 +1,156 @@
+/* styles/instrument.css - Đảm bảo bố cục ảnh và chi tiết sản phẩm đúng */
+
+.product-detail-container {
+    padding: 30px 0;
+}
+
+.product-info-wrap {
+    display: flex;
+    /* Bật Flexbox cho khối chính: Ảnh và Chi tiết */
+    gap: 40px;
+    /* Khoảng cách giữa ảnh và chi tiết */
+    margin-bottom: 50px;
+}
+
+/* Phần quản lý ảnh */
+.product-images {
+    flex: 1;
+    /* Ảnh và chi tiết chia đôi không gian (hoặc 1 phần) */
+    display: flex;
+    flex-direction: column;
+    /* Ảnh chính ở trên, thumbnail ở dưới */
+    align-items: center;
+}
+
+.main-image {
+    width: 100%;
+    max-width: 450px;
+    /* Giới hạn kích thước ảnh chính */
+    margin-bottom: 15px;
+}
+
+.main-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border: 1px solid #eee;
+    padding: 5px;
+}
+
+.thumbnail-gallery {
+    display: flex;
+    flex-direction: row;
+    /* Thumbnail nằm ngang */
+    gap: 8px;
+    overflow-x: auto;
+    width: 100%;
+    justify-content: center;
+}
+
+.thumbnail-gallery img {
+    width: 80px;
+    /* Kích thước thumbnail cố định */
+    height: 80px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border 0.2s;
+}
+
+.thumbnail-gallery .active-thumb {
+    border-color: #44612d;
+    /* Màu viền cho ảnh thumbnail đang được chọn */
+}
+
+/* Phần chi tiết sản phẩm */
+.product-details {
+    flex: 1;
+}
+
+.product-details h1 {
+    color: #333;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.price {
+    font-size: 24px;
+    color: #8B0000;
+    /* Màu đỏ đậm cho giá */
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* Form Thêm vào giỏ hàng */
+.quantity-control {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.quantity-control label {
+    font-size: 18px;
+    font-weight: 500;
+    margin-right: 15px;
+}
+
+.pro-qty {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.pro-qty input {
+    width: 50px;
+    text-align: center;
+    border: none;
+    outline: none;
+    padding: 8px 0;
+    -moz-appearance: textfield;
+}
+
+.pro-qty input::-webkit-outer-spin-button,
+.pro-qty input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.qty-btn {
+    padding: 8px 12px;
+    background: #f7f7f7;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.qty-btn:hover {
+    background: #eee;
+}
+
+.btn-cart {
+    padding: 12px 25px;
+    background-color: #44612d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-cart:hover {
+    background-color: #5e925e;
+}
+
+/* Mô tả sản phẩm */
+.product-description {
+    clear: both;
+    /* Đảm bảo không bị ảnh hưởng bởi layout flex phía trên */
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+}

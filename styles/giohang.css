@@ -1,0 +1,216 @@
+/* ===================================== */
+/* BASE STYLES & LAYOUT */
+/* ===================================== */
+.main_content {
+    width: 85%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.main_content h2 {
+    text-align: center;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+    border-bottom: 2px solid #eeeeee;
+    padding-bottom: 10px;
+}
+
+/* ===================================== */
+/* CART TABLE STYLES */
+/* ===================================== */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border: none;
+}
+
+.cart-table thead tr {
+    background-color: #f7f7f7;
+    border-bottom: 2px solid #ddd;
+}
+
+.cart-table th,
+.cart-table td {
+    padding: 15px 10px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    font-size: 15px;
+}
+
+.cart-table th {
+    font-weight: 700;
+    color: #555;
+    text-transform: uppercase;
+}
+
+.cart-table tbody tr:hover {
+    background-color: #fcfcfc;
+}
+
+/* Cột Sản phẩm */
+.cart-table td:nth-child(1) {
+    text-align: left;
+    max-width: 300px;
+    font-weight: 500;
+}
+
+/* Cột Đơn giá & Thành tiền */
+.cart-table td:nth-child(2),
+.cart-table td:nth-child(4) {
+    font-weight: 600;
+    color: #cc0000;
+}
+
+/* Hàng Tổng cộng */
+.total-row {
+    background-color: #fffaf0;
+    /* Màu nền nhẹ cho tổng cộng */
+    font-size: 16px;
+}
+
+.total-row td {
+    border-top: 2px solid #ddd;
+}
+
+
+/* Căn chỉnh input số lượng */
+.cart-table input[type="number"] {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    width: 60px !important;
+    transition: border-color 0.3s;
+}
+
+
+/* ===================================== */
+/* Xóa Sản phẩm (Link) */
+/* ===================================== */
+.btn-delete {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #ff5555;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-delete:hover {
+    background-color: #e04444;
+    transform: scale(1.05);
+}
+
+/* ===================================== */
+/* CART ACTIONS */
+/* ===================================== */
+
+.cart-summary {
+    padding: 10px 0;
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    /* Mặc định đẩy nút sang phải */
+}
+
+/* Điều chỉnh vị trí cho các khối hành động cụ thể */
+.update-area {
+    justify-content: flex-start;
+    /* Nút Cập nhật nằm bên trái */
+}
+
+.checkout-area {
+    justify-content: flex-end;
+    /* Nút Thanh toán nằm bên phải */
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.cart-actions {
+    display: flex;
+    gap: 15px;
+}
+
+
+/* Nút Cập nhật và Đặt hàng */
+.btn-update,
+.btn-checkout {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: background-color 0.3s, transform 0.1s;
+    min-width: 200px;
+}
+
+.btn-update {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-update:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+.btn-checkout {
+    background-color: #ff8c00;
+    color: white;
+}
+
+.btn-checkout:hover {
+    background-color: #e67e00;
+    transform: translateY(-2px);
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+@media (max-width: 768px) {
+    .main_content {
+        width: 100%;
+        margin: 10px auto;
+        padding: 15px;
+    }
+
+    .cart-table th,
+    .cart-table td {
+        padding: 8px 5px;
+        font-size: 13px;
+    }
+
+    .cart-summary {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .update-area,
+    .checkout-area {
+        justify-content: center;
+    }
+
+    .cart-actions {
+        width: 100%;
+    }
+
+    .btn-update,
+    .btn-checkout {
+        width: 100%;
+        min-width: unset;
+        margin: 5px 0;
+    }
+}
